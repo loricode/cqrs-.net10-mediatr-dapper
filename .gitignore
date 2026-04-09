@@ -1,0 +1,5 @@
+/SecurityWebApi/bin/
+/SecurityWebApi/obj/
+.vs/
+*.user
+*.suo
