@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "PSk2ne63BOo=",
+  "dgSpecHash": "rVD7Xed94xg=",
   "success": true,
   "projectFilePath": "C:\\Users\\ajcam\\Desktop\\mnfasi\\Security\\Application\\Application.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ajcam\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\ajcam\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "C:\\Users\\ajcam\\.nuget\\packages\\mediatr\\11.1.0\\mediatr.11.1.0.nupkg.sha512",
     "C:\\Users\\ajcam\\.nuget\\packages\\mediatr.contracts\\1.0.1\\mediatr.contracts.1.0.1.nupkg.sha512",
     "C:\\Users\\ajcam\\.nuget\\packages\\mediatr.extensions.microsoft.dependencyinjection\\11.1.0\\mediatr.extensions.microsoft.dependencyinjection.11.1.0.nupkg.sha512",

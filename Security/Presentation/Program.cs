@@ -4,6 +4,9 @@ using Infrastructure.Persistence.Product;
 using Application.Interfaces;
 using Application.Features.Product.Commands.CreateProduct;
 using Aplicacion.Features.Product.Querys;
+using Application.Common.Behaviors;
+using FluentValidation;
+using Presentation.Middlewares;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -11,11 +14,17 @@ var builder = WebApplication.CreateBuilder(args);
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
+
 builder.Services.AddEndpointsApiExplorer();
+
 
 builder.Services.AddControllers();
 
+builder.Services.AddValidatorsFromAssembly(typeof(CreateProductCommandValidator).Assembly);
+
 builder.Services.AddMediatR(typeof(GetAllProductQuery).Assembly);
+
+builder.Services.AddTransient(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
 
 builder.Services.Configure<ConnectionDB>(
     builder.Configuration.GetSection("ConnectionStrings"));
@@ -46,6 +55,7 @@ if (app.Environment.IsDevelopment())
 
 app.UseCors("CorsPolicy");
 
+app.UseMiddleware<ExceptionMiddleware>();
 
 app.UseHttpsRedirection();
 

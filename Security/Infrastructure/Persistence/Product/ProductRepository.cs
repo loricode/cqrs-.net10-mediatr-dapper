@@ -2,9 +2,7 @@ using Dapper;
 using System.Data;
 using Domain.Entities.Product;
 using Application.Interfaces;
-
 using Infrastructure.Persistence.Connections;
-
 
 namespace Infrastructure.Persistence.Product;
 

@@ -74,3 +74,5 @@ C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\obj\Debug\net10.0\Presentati
 C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\obj\Debug\net10.0\Presentation.genruntimeconfig.cache
 C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\obj\Debug\net10.0\ref\Presentation.dll
 C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\bin\Debug\net10.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\ajcam\Desktop\mnfasi\Security\Presentation\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
